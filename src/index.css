@@ -1,0 +1,55 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@theme {
+  --color-civic-orange: #F47721;
+  --color-civic-orange-dark: #D96314;
+  --color-civic-navy: #14243B;
+  --color-civic-navy-soft: #1E3352;
+  --color-civic-white: #FFFFFF;
+  --color-civic-bg: #F4F6F8;
+  --color-civic-muted: #657184;
+  --color-civic-border: #E2E7EE;
+  --color-civic-success: #218653;
+  --color-civic-warning: #E9A23B;
+  --color-civic-danger: #D94841;
+
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    color: #14243B;
+    background-color: #F4F6F8;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+
+  :focus-visible {
+    outline: 2px solid #F47721;
+    outline-offset: 2px;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.leaflet-container {
+  font-family: var(--font-sans);
+  z-index: 10;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

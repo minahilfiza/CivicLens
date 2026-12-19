@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" fill="none" role="img" aria-label="CivicLens">
+  <!-- Magnifying glass handle -->
+  <path d="M44.5 44.5L56.5 56.5" stroke="#F47721" stroke-width="6" stroke-linecap="round"/>
+  <!-- Outer lens ring -->
+  <circle cx="28" cy="28" r="22" fill="#FFFFFF" stroke="#14243B" stroke-width="4.5"/>
+  <!-- Subtle inner accent arc -->
+  <path d="M13 18.5A17.5 17.5 0 0 1 28 10.5" stroke="#F47721" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Government building silhouette inside lens -->
+  <path d="M16 37H40V40H16V37Z" fill="#14243B"/>
+  <path d="M18 35H38V36.5H18V35Z" fill="#14243B"/>
+  <!-- Four classical pillars -->
+  <rect x="20" y="25.5" width="2.6" height="9" rx="0.6" fill="#14243B"/>
+  <rect x="24.6" y="25.5" width="2.6" height="9" rx="0.6" fill="#14243B"/>
+  <rect x="29.2" y="25.5" width="2.6" height="9" rx="0.6" fill="#14243B"/>
+  <rect x="33.8" y="25.5" width="2.6" height="9" rx="0.6" fill="#14243B"/>
+  <!-- Cornice and dome -->
+  <path d="M17.5 23.2H38.5V25H17.5V23.2Z" fill="#14243B"/>
+  <path d="M21 22.8C21 18.5 24.1 15.6 28 15.6C31.9 15.6 35 18.5 35 22.8H21Z" fill="#F47721"/>
+  <rect x="27.2" y="13.2" width="1.6" height="2.8" rx="0.8" fill="#14243B"/>
+  <!-- Wordmark -->
+  <text x="68" y="42" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="30" font-weight="800" letter-spacing="-0.03em">
+    <tspan fill="#14243B">CIVIC</tspan><tspan fill="#F47721">LENS</tspan>
+  </text>
+</svg>

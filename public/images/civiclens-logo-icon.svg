@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="CivicLens Icon">
+  <rect width="64" height="64" rx="14" fill="#FFFFFF"/>
+  <path d="M43 43L55 55" stroke="#F47721" stroke-width="6.5" stroke-linecap="round"/>
+  <circle cx="28" cy="28" r="20.5" fill="#F4F6F8" stroke="#14243B" stroke-width="4.5"/>
+  <path d="M14 19A16.5 16.5 0 0 1 28 11.5" stroke="#F47721" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M16.5 37H39.5V40H16.5V37Z" fill="#14243B"/>
+  <rect x="20" y="25.5" width="2.6" height="10.5" rx="0.5" fill="#14243B"/>
+  <rect x="24.5" y="25.5" width="2.6" height="10.5" rx="0.5" fill="#14243B"/>
+  <rect x="29" y="25.5" width="2.6" height="10.5" rx="0.5" fill="#14243B"/>
+  <rect x="33.5" y="25.5" width="2.6" height="10.5" rx="0.5" fill="#14243B"/>
+  <path d="M17.5 23.2H38.5V25H17.5V23.2Z" fill="#14243B"/>
+  <path d="M21 22.8C21 18.8 24 16 28 16C32 16 35 18.8 35 22.8H21Z" fill="#F47721"/>
+  <rect x="27.2" y="13.5" width="1.6" height="2.8" rx="0.8" fill="#14243B"/>
+</svg>

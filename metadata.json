@@ -1,0 +1,6 @@
+{
+  "name": "CivicLens",
+  "description": "AI-powered civic issue reporting and government department coordination platform for Pakistan. See it. Report it. Get it fixed.",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
